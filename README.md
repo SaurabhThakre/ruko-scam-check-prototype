@@ -30,3 +30,9 @@ flowchart TD
 ## Prototype scope
 
 The 11-screen walkthrough runs on Claude. Screens 3–9 use built-in rules and sample data to illustrate the proposed Android Messages experience. The payment, family approval, and reporting actions are simulated. Screen 11 uses live AI within the Claude artifact.
+
+## Professional portfolio
+
+**Project team contributor:** [Saurabh Thakre](https://github.com/SaurabhThakre) | MBA, IIM Bangalore (2025–2027) | Product Management, AI and Enterprise Data Products
+
+[Personal portfolio](https://saurabhthakre.github.io/) · [LinkedIn](https://www.linkedin.com/in/saurabhthakre165/)
